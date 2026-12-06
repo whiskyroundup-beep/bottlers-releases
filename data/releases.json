@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30",
- "count": 123,
+ "updated": "2026-12-07",
+ "count": 125,
  "fx": {
-  "date": "2026-11-27",
-  "GBP": 208.67,
-  "USD": 159.39,
-  "EUR": 174.71,
+  "date": "2026-12-04",
+  "GBP": 208.56,
+  "USD": 160.94,
+  "EUR": 173.91,
   "source": "三菱UFJ銀行 公表相場（三菱UFJリサーチ&コンサルティング掲載、TTSとTTBの平均）"
  },
  "labels": {
@@ -40,8 +40,8 @@
    "tier": "A",
    "tier_confirmed": true,
    "jp_importer": "ジャパンインポートシステム",
-   "check_note": "業界報道で11/23発表のコニサーズチョイス フェスティブ・コレクション4樽を確認。タリスカー1987は業界報道で度数・本数・価格を確認",
-   "checked": "2026-11-30",
+   "check_note": "業界報道で12/2発表のストラスアイラ1967（イヤー・オブ・ザ・ファイアゴート）を確認",
+   "checked": "2026-12-07",
    "name_en": "Gordon & MacPhail"
   },
   {
@@ -51,7 +51,7 @@
    "tier_confirmed": true,
    "jp_importer": "ウィスク・イー",
    "check_note": "公式サイトの現行リリース欄でオリジナル・コレクション6本を確認（10/20更新、発表日の記載なし）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Cadenhead's"
   },
   {
@@ -61,7 +61,7 @@
    "tier_confirmed": true,
    "jp_importer": "ジャパンインポートシステム",
    "check_note": "公式ショップでOPスペイサイド8年 クリスマスエディションを確認したが、発表日・度数など詳細を確認できず未掲載",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Douglas Laing"
   },
   {
@@ -71,7 +71,7 @@
    "tier_confirmed": true,
    "jp_importer": "ジャパンインポートシステム",
    "check_note": "直近90日の公式発表は未確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Hunter Laing"
   },
   {
@@ -81,7 +81,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式サイトに新作一覧なし。直近90日の公式発表は未確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Adelphi"
   },
   {
@@ -90,8 +90,8 @@
    "tier": "B",
    "tier_confirmed": true,
    "jp_importer": "ウィスク・イー",
-   "check_note": "WebSearchで直近90日の新作報道なし",
-   "checked": "2026-11-30",
+   "check_note": "業界報道のトーモア新コアレンジは蒸留所のオフィシャルのため対象外。ボトラーとしての新作は未確認",
+   "checked": "2026-12-07",
    "name_en": "Elixir Distillers"
   },
   {
@@ -101,7 +101,7 @@
    "tier_confirmed": true,
    "jp_importer": "ウィスク・イー",
    "check_note": "公式ブログの最新は掲載済みのサマータイム・スペシャルズ",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "That Boutique-y Whisky Company"
   },
   {
@@ -111,7 +111,7 @@
    "tier_confirmed": true,
    "jp_importer": "スリーリバーズ",
    "check_note": "11月の報道はBonhamsオークション（2025年）とAIガイドの告知で新作ではない。新作は掲載済みの10年のみ",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Compass Box"
   },
   {
@@ -121,7 +121,7 @@
    "tier_confirmed": true,
    "jp_importer": "エイコーン",
    "check_note": "公式ショップの新着を確認。新着のソーホー・セレクションは熟成3年未満のため対象外",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Milroy's of Soho"
   },
   {
@@ -130,8 +130,8 @@
    "tier": "A",
    "tier_confirmed": false,
    "jp_importer": "ウィスク・イー",
-   "check_note": "11/27の業界報道はキングスバーンズでのブレンド体験の告知で新作ではない。キャッスル・コレクション第2弾は未確認",
-   "checked": "2026-11-30",
+   "check_note": "WebSearchでキャッスル・コレクション第2弾など11/8以降の新作は未確認",
+   "checked": "2026-12-07",
    "name_en": "Wemyss Malts"
   },
   {
@@ -141,7 +141,7 @@
    "tier_confirmed": true,
    "jp_importer": "ウィスク・イー",
    "check_note": "公式ブログで2026年秋リリースとアイラ・エクスクルーシブを確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Murray McDavid"
   },
   {
@@ -150,8 +150,8 @@
    "tier": "A",
    "tier_confirmed": false,
    "jp_importer": "ウィスク・イー",
-   "check_note": "業界報道のオーヘントッシャン オクターヴ ミズナラ仕上げはThe Spirits Embassy限定のため対象外。輸入元欄は取扱一覧で未確認のため据え置き",
-   "checked": "2026-11-30",
+   "check_note": "WebSearchで11/6のロングモーン54年以降の公式発表・業界報道なし",
+   "checked": "2026-12-07",
    "name_en": "Duncan Taylor"
   },
   {
@@ -161,7 +161,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式サイトにニュース・新作一覧なし",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Blackadder"
   },
   {
@@ -170,8 +170,8 @@
    "tier": "A",
    "tier_confirmed": true,
    "jp_importer": null,
-   "check_note": "業界報道の2026 Odyssey（20本）は7月発表で掲載済みの判断どおり期間外。直近の自社ボトリング新作は未確認",
-   "checked": "2026-11-30",
+   "check_note": "業界報道の2026 Odyssey（20本）は7月発表で期間外。直近の新作は未確認",
+   "checked": "2026-12-07",
    "name_en": "Berry Bros. & Rudd"
   },
   {
@@ -180,8 +180,8 @@
    "tier": "A",
    "tier_confirmed": true,
    "jp_importer": null,
-   "check_note": "公式ショップの最新リリース欄で4本を確認。ミステリーモルトNo.6は6月発表で期間外",
-   "checked": "2026-11-30",
+   "check_note": "業界報道で12/2発表のチャリティ版クライヌリッシュ2016を確認",
+   "checked": "2026-12-07",
    "name_en": "Thompson Bros."
   },
   {
@@ -191,7 +191,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ショップの最新欄で新作を確認（発表日の記載なし）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Decadent Drinks (Whisky Sponge)"
   },
   {
@@ -201,7 +201,7 @@
    "tier_confirmed": true,
    "jp_importer": "ウィスク・イー",
    "check_note": "公式サイトのLatest Releasesで3本を確認（発表日の記載なし）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Watt Whisky"
   },
   {
@@ -210,8 +210,8 @@
    "tier": "A",
    "tier_confirmed": false,
    "jp_importer": null,
-   "check_note": "業界報道で11/9発表のビッグディッパー10年を確認",
-   "checked": "2026-11-30",
+   "check_note": "WebSearchで11/9のビッグディッパー10年以降の公式発表・業界報道なし",
+   "checked": "2026-12-07",
    "name_en": "North Star Spirits"
   },
   {
@@ -221,7 +221,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ショップに商品一覧あり。発表日の記載がなく直近90日か判断できず未掲載",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Dramfool"
   },
   {
@@ -231,7 +231,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ニュースあり。最新はBatch 20（6月）で期間外",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Infrequent Flyers"
   },
   {
@@ -241,7 +241,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ニュースでサウィン2026（7本）を確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Hannah Whisky Merchants"
   },
   {
@@ -251,7 +251,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式サイトに日付つきの新作情報・ショップなし",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "James Eadie"
   },
   {
@@ -261,7 +261,7 @@
    "tier_confirmed": false,
    "jp_importer": null,
    "check_note": "WebSearchで直近90日の公式発表・業界報道なし（今週も確認できず）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Langside Distillers"
   },
   {
@@ -271,7 +271,7 @@
    "tier_confirmed": false,
    "jp_importer": null,
    "check_note": "WebSearchで直近90日の公式発表・業界報道なし（今週も確認できず）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Golden Cask"
   },
   {
@@ -281,7 +281,7 @@
    "tier_confirmed": false,
    "jp_importer": null,
    "check_note": "WebSearchで直近90日の公式発表・業界報道なし（今週も確認できず）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "The Whisky Agency"
   },
   {
@@ -291,7 +291,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ショップの新着でNo.276〜282を確認（発表日の記載なし）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Malt Barn"
   },
   {
@@ -301,7 +301,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ショップに新着あり。自社の新作は未確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Sansibar"
   },
   {
@@ -311,7 +311,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "Whiskybase Shopの新着でトマーティン1994を確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Archives"
   },
   {
@@ -321,7 +321,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式カタログのNew表示で2026年ボトリングを確認（発表日の記載なし）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Wilson & Morgan"
   },
   {
@@ -331,7 +331,7 @@
    "tier_confirmed": true,
    "jp_importer": "ウィスク・イー",
    "check_note": "公式ショップ・ニュースとも2024年2月以降の更新なし",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Samaroli"
   },
   {
@@ -341,7 +341,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ショップで7/28・9/17・10/22公開の新作を確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Single Cask Nation"
   },
   {
@@ -351,7 +351,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式の最新情報は2025年10月が最後。直近90日の公式発表なし",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "T&T TOYAMA"
   },
   {
@@ -361,7 +361,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "自社直販のNEWS・新着を確認。川越まつり記念ボトルはイベント記念のため対象外",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Acorn"
   },
   {
@@ -371,7 +371,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "11月の業界報道のワインカスク・コレクション3本はThe Whisky Exchange限定のため対象外。自社の一般向け新作の公式発表は未確認",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Signatory Vintage"
   },
   {
@@ -381,7 +381,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式ニュースのカスクコレクションNo.81を掲載済み。WebSearchで出たカスク・スペイサイド10年の報道は2019年のもので対象外",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "A.D. Rattray"
   },
   {
@@ -391,7 +391,7 @@
    "tier_confirmed": true,
    "jp_importer": "ジャパンインポートシステム",
    "check_note": "ボトラー自身の発表なし。ケルティック ラフロイグ1999は輸入元の2月発表で期間外",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Kingsbury"
   },
   {
@@ -401,7 +401,7 @@
    "tier_confirmed": true,
    "jp_importer": null,
    "check_note": "公式サイトにニュース欄・ショップなし",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Cooper's Choice"
   },
   {
@@ -411,7 +411,7 @@
    "tier_confirmed": false,
    "jp_importer": null,
    "check_note": "WebSearchで直近90日の公式発表・業界報道なし（今週も確認できず）",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "name_en": "Jack Wiebers"
   }
  ],
@@ -4108,6 +4108,68 @@
    "checked": "2026-11-30",
    "name": "ダルユーイン 2008",
    "name_en": "Dailuaine 2008 Connoisseurs Choice Festive Collection Gordon & MacPhail"
+  },
+  {
+   "id": "gm-fire-goat-strathisla-1967",
+   "bottler_id": "gm",
+   "series": "イヤー・オブ・ザ・ファイアゴート",
+   "distillery": "ストラスアイラ",
+   "region": "スペイサイド",
+   "vintage": "1967",
+   "age": 58,
+   "cask": "ファーストフィル シェリーバット",
+   "abv": 55.0,
+   "bottles": 50,
+   "size_ml": null,
+   "price": {
+    "amount": 8000,
+    "currency": "GBP"
+   },
+   "jp_price": null,
+   "announced": "2026-12-02",
+   "first_seen": "2026-12-07",
+   "source_url": "https://thewhiskeywash.com/whiskey-news/gordon-macphail-launches-1967-strathisla-for-year-of-the-fire-goat/",
+   "source_name": "The Whiskey Wash",
+   "collab": null,
+   "jp_status": "jp_route",
+   "jp_note": "輸入元：ジャパンインポートシステム",
+   "buy_status": "buy_unknown",
+   "buy_note": "",
+   "note": "旧正月向けのシングルカスク。世界50本",
+   "checked": "2026-12-07",
+   "name": "ストラスアイラ 1967",
+   "name_en": "Strathisla 1967 58 Year Old Year of the Fire Goat Gordon & MacPhail"
+  },
+  {
+   "id": "thompson-hogmanay-clynelish-2016-10",
+   "bottler_id": "thompson",
+   "series": "",
+   "distillery": "クライヌリッシュ",
+   "region": "ハイランド",
+   "vintage": "2016",
+   "age": 10,
+   "cask": "ファーストフィル バーボンホグスヘッド",
+   "abv": 46.0,
+   "bottles": 176,
+   "size_ml": null,
+   "price": {
+    "amount": 45,
+    "currency": "GBP"
+   },
+   "jp_price": null,
+   "announced": "2026-12-02",
+   "first_seen": "2026-12-07",
+   "source_url": "https://thewhiskeywash.com/whiskey-news/thompson-bros-charity-clynelish-funds-dornoch-hogmanay-party/",
+   "source_name": "The Whiskey Wash",
+   "collab": null,
+   "jp_status": "jp_unknown",
+   "jp_note": "",
+   "buy_status": "buy_unknown",
+   "buy_note": "",
+   "note": "利益を地元ドーノックの年越しイベントに寄付するチャリティ版",
+   "checked": "2026-12-07",
+   "name": "クライヌリッシュ 10年 2016",
+   "name_en": "Clynelish 10 2016 Hogmanay Charity Single Cask Thompson Bros"
   }
  ]
 }
